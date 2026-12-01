@@ -1,0 +1,528 @@
+{
+  "status": "VERIFIED_ARCHIVE_EXTENSION",
+  "checkpoint_rows": 2928,
+  "archive_rows": 3000,
+  "added_rows": 72,
+  "shared_rows_identical": true,
+  "run_manifests_identical": true,
+  "added_rows_by_scenario": {
+    "s3b": 72
+  },
+  "added_keys": [
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "ctgan",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "ctgan",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "ctgan",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "ctgan",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "oracle",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "oracle",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "oracle",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "oracle",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "smote",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "smote",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "smote",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10026,
+      "method": "smote",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "baseline",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "baseline",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "baseline",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "baseline",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "class_weight",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "class_weight",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "class_weight",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "class_weight",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "ctgan",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "ctgan",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "ctgan",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "ctgan",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "oracle",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "oracle",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "oracle",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "oracle",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "smote",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "smote",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "smote",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10027,
+      "method": "smote",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "baseline",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "baseline",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "baseline",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "baseline",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "class_weight",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "class_weight",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "class_weight",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "class_weight",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "ctgan",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "ctgan",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "ctgan",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "ctgan",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "oracle",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "oracle",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "oracle",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "oracle",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "smote",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "smote",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "smote",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10028,
+      "method": "smote",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "baseline",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "baseline",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "baseline",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "baseline",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "class_weight",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "class_weight",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "class_weight",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "class_weight",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "ctgan",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "ctgan",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "ctgan",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "ctgan",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "oracle",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "oracle",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "oracle",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "oracle",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "smote",
+      "model": "LR",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "smote",
+      "model": "LR",
+      "threshold_policy": "val_tuned"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "smote",
+      "model": "RF",
+      "threshold_policy": "default"
+    },
+    {
+      "scenario": "s3b",
+      "seed": 10029,
+      "method": "smote",
+      "model": "RF",
+      "threshold_policy": "val_tuned"
+    }
+  ],
+  "scope": "Stored records verified; no training rerun or prospective-freeze certification.",
+  "archive_name": "final_experiment_results.zip",
+  "archive_sha256": "b5d345abfa9c98d0ccddc3dceab5a52337c0bf227f35e5e67f387a0e08f11e81",
+  "checkpoint_sha256": "43de830af0c903d00d3dc9a9d7ee03f34295b781a376fc5f9b2f7d03ab626533",
+  "restored_csv_sha256": "1d211d364c4c2b854cc7fedc2780e9c75f20124111c4c90b82c67711f55ba0f6",
+  "source_commit": "24aebc071b8729933dc6188e91127e79060ae189",
+  "recomputed_comparisons": 40,
+  "holm_significant_decreases": 25,
+  "holm_significant_increases": 0,
+  "archived_statistics_match": true,
+  "csv_output_newlines": "LF"
+}

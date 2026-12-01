@@ -1,3 +1,43 @@
+# Completed evaluation: validated archive restoration
+
+The canonical stored result is `outputs_confirmatory/results_per_seed.csv` (3,000 rows).
+The previous Git checkpoint had 2,928 rows. All common keys, numeric values, test
+fingerprints and run-manifest fields match the author's completed archive. The
+restoration adds only the 72 missing records from s3b, seeds 10026-10029.
+No model training was performed during restoration.
+
+## Recompute the primary analysis
+
+From the repository root, in an environment with NumPy, pandas and SciPy:
+
+```bash
+python research/benchmark_v2/confirmatory_protocol.py --protocol research/benchmark_v2/protocol_preflight.json --results research/benchmark_v2/outputs_confirmatory/results_per_seed.csv --output research/benchmark_v2/outputs_confirmatory/analysis
+```
+
+The stored paired summary contains 40 comparisons, with 25 Holm-significant
+AP decreases and no Holm-significant AP increases. Its estimates, intervals,
+and p-values match the completed archive. The 95% t intervals are unadjusted.
+The two threshold policies do not constitute independent AP observations.
+
+## Restoration audit and regression checks
+
+- `outputs_confirmatory/archive_sync_audit.json` records source identities and added keys.
+- `tools/restore_archived_results.py` rejects changed common values, mismatched
+  manifests, duplicate/missing experiment keys, invalid values and inconsistent fingerprints.
+- Run `python -m unittest discover -s tests -v` for the restoration regression tests.
+- See [RESULTS_RESTORATION.md](RESULTS_RESTORATION.md) for provenance and limits.
+
+## Remaining methodological work
+
+This restoration does not change the historical training or selection procedure.
+Global epoch-selection automation, source/environment fingerprinting, the SMOTE
+scaling sensitivity study, and real-data extension remain separate follow-ups.
+Protocol labels alone do not prove prospective preregistration.
+
+---
+
+## Earlier benchmark documentation
+
 # Benchmark v2 — exploratory protocol
 
 This is a **review branch**, not a frozen confirmatory experiment. It reuses `research/generator_v2/generators.py` without changing the existing pilot or benchmark v1.
@@ -18,3 +58,4 @@ Outputs: `results_per_seed.csv`, `results_summary.csv`, `quality_per_seed.csv`, 
 **Before confirmatory runs:** inspect the augmentation budget, CTGAN architecture and epoch selection, test shift assumptions, multi-seed reproducibility, quality metric choice, statistical analysis plan, and dataset scenario definitions. Commit a protocol freeze separately. Outputs should not be interpreted as confirmatory evidence.
 
 **Note:** Creating this branch remotely does not alter an existing local `feature/benchmark-integration` branch.
+
