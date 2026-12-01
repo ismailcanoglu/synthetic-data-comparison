@@ -27,10 +27,44 @@ The two threshold policies do not constitute independent AP observations.
 - Run `python -m unittest discover -s tests -v` for the restoration regression tests.
 - See [RESULTS_RESTORATION.md](RESULTS_RESTORATION.md) for provenance and limits.
 
+## Reproduce global CTGAN epoch selection without training
+
+From the repository root:
+
+```powershell
+python research/benchmark_v2/select_global_ctgan_epochs.py
+```
+
+This reads only the archived development validation records, their selection manifest,
+and the protocol's development/evaluation seed definitions. It neither trains CTGAN
+nor reads final test-result CSVs. Outputs go to `epoch_selection_reproduced/`:
+
+- `global_validation_summary.csv`: all candidate epochs, separately for LR and RF.
+- `global_selected_epochs.csv`: highest mean validation AP per classifier, with exact
+  ties resolved toward the smaller epoch.
+- `global_selection_manifest.json`: criterion, candidate epochs and input checksums.
+
+The complete scenario × development-seed × epoch × classifier grid is required.
+Duplicate/missing rows, invalid AP values, evaluation-style inputs, and overlapping
+seed sets are rejected. The stored records reproduce LR=10 and RF=10, including
+the archived mean AP, standard deviation and n=50 records per candidate/model.
+
+**Historical weighting:** this intentionally reproduces equal scenario-seed record
+weighting. s1, s3a and s3b share training distributions, so n=50 is not 50 independent
+development datasets. Scenario-specific selection and alternative weighting remain
+separate sensitivity analyses. The original selection artifacts and frozen protocol
+are preserved. This reproduction does not prove prospective registration.
+
+Run all restoration and selection tests with:
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
 ## Remaining methodological work
 
 This restoration does not change the historical training or selection procedure.
-Global epoch-selection automation, source/environment fingerprinting, the SMOTE
+Source/environment fingerprinting, the SMOTE
 scaling sensitivity study, and real-data extension remain separate follow-ups.
 Protocol labels alone do not prove prospective preregistration.
 
@@ -58,4 +92,5 @@ Outputs: `results_per_seed.csv`, `results_summary.csv`, `quality_per_seed.csv`, 
 **Before confirmatory runs:** inspect the augmentation budget, CTGAN architecture and epoch selection, test shift assumptions, multi-seed reproducibility, quality metric choice, statistical analysis plan, and dataset scenario definitions. Commit a protocol freeze separately. Outputs should not be interpreted as confirmatory evidence.
 
 **Note:** Creating this branch remotely does not alter an existing local `feature/benchmark-integration` branch.
+
 
