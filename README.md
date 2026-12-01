@@ -1,4 +1,4 @@
-# Bilingual conference study / İki dilli bildiri çalışması
+# Conference study 
 
 ## Installation / Kurulum
 Python 3.11 recommended. In PowerShell:
