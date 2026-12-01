@@ -1,0 +1,8 @@
+{
+  "status": "ANALYSIS_ONLY_NOT_PROOF_OF_PROSPECTIVE_FREEZE",
+  "primary": "paired AP differences versus baseline",
+  "ci": "two-sided 95% Student t interval on paired seed differences (unadjusted)",
+  "comparisons": "4 methods x 2 models x 5 scenarios = 40",
+  "test": "two-sided one-sample t-test on paired AP differences",
+  "multiplicity": "Holm step-down across all 40 primary comparisons; alpha=0.05"
+}

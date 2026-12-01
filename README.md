@@ -1,3 +1,6 @@
+> **Current 30-seed benchmark:** see [research/benchmark_v2/README.md](research/benchmark_v2/README.md).
+> The D1-D4 instructions below describe historical five-seed experiments, not the completed 3,000-row evaluation.
+
 # Bilingual conference study / İki dilli bildiri çalışması
 
 ## Installation / Kurulum
@@ -21,3 +24,4 @@ CTGAN may take several minutes per seed on CPU. If CTGAN fails, the run is expli
 - SMOTE and CTGAN are trained on training data only; the synthetic-data category overlaps with augmentation conceptually.
 - Run the new application before citing new PR-AUC or paired bootstrap outputs.
 - Conference rules: English, 350–500 words, one page, no figures/tables/equations/references, 3–5 keywords.
+
