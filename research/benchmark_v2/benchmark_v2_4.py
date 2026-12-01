@@ -22,6 +22,7 @@ from sklearn.preprocessing import StandardScaler
 
 from benchmark_v2 import Settings, sample, augment, derived_seed, digest, residual, METHODS
 from confirmatory_protocol import validate_protocol
+from runtime_identity import capture_identity, git_commit, require_same_identity
 
 MODELS = ("LR", "RF")
 FIELDS = ["scenario", "seed", "method", "model", "threshold_policy",
@@ -122,15 +123,20 @@ def run(cfg, output, protocol=None):
     signature = hashlib.sha256(canonical).hexdigest()
     protocol_signature = (hashlib.sha256(json.dumps(protocol, sort_keys=True).encode("utf-8")).hexdigest()
                           if protocol is not None else None)
+    identity = capture_identity()
     manifest_path = output / "run_manifest.json"
     if manifest_path.exists():
         previous = json.loads(manifest_path.read_text(encoding="utf-8"))
+        require_same_identity(previous, identity)
         if previous["config_sha256"] != signature or previous.get("protocol_sha256") != protocol_signature:
             raise ValueError("Output directory already belongs to another configuration")
     else:
+        if any((output / name).exists() for name in ("results_per_seed.csv", "failures.csv")):
+            raise ValueError("Checkpoint files without a manifest; use a new output directory")
         manifest_path.write_text(json.dumps({
             "config_sha256": signature, "protocol_sha256": protocol_signature,
             "config": cfg, "protocol": protocol, "python": platform.python_version(),
+            "runtime_identity": identity, "git_commit": git_commit(),
             "status": cfg["status"]
         }, indent=2), encoding="utf-8")
     results_path = output / "results_per_seed.csv"

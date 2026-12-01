@@ -94,3 +94,23 @@ Outputs: `results_per_seed.csv`, `results_summary.csv`, `quality_per_seed.csv`, 
 **Note:** Creating this branch remotely does not alter an existing local `feature/benchmark-integration` branch.
 
 
+
+
+### Runtime identity and safe resume
+
+New v2.4 runs record Python, OS/architecture, seven numerical/ML package versions,
+and SHA-256 hashes of the runner, augmentation, generator, protocol and identity
+modules in `run_manifest.json`. Source text uses normalized line endings. The Git
+commit is recorded when available; unrelated commits do not block resume when
+the identity is unchanged. Relevant uncommitted source changes affect the hashes.
+
+Resume checks identity before reading checkpoints or training. A mismatch, legacy
+manifest without identity, or checkpoint files without a manifest is rejected.
+Restore the original code/environment or choose a new output directory. Never
+backfill old manifests with current versions as historical metadata. Archived
+3,000-row results remain unchanged and can still be analyzed/restored with the
+existing tools; this does not certify their historical environment.
+
+This is a conservative compatibility check, not a guarantee of bitwise reproduction:
+CPU/BLAS, transitive packages, threads and hardware can also affect results. Keep
+the local `pip freeze` separately.
