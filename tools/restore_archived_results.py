@@ -73,7 +73,7 @@ def main():
     if args.output.resolve() == args.existing.resolve():
         parser.error('Use a separate output path; never overwrite the input checkpoint')
     with zipfile.ZipFile(args.archive) as archive:
-        complete_bytes = archive.read('results_per_seed.csv')
+        complete_bytes = archive.read('results_per_seed.csv').replace(b'\r\n', b'\n')
         complete = pd.read_csv(io.BytesIO(complete_bytes))
         manifest = json.loads(archive.read('run_manifest.json'))
     report = verify_extension(complete, pd.read_csv(args.existing), manifest,

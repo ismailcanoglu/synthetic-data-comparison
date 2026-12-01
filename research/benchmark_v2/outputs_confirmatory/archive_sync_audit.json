@@ -518,10 +518,11 @@
   "archive_name": "final_experiment_results.zip",
   "archive_sha256": "b5d345abfa9c98d0ccddc3dceab5a52337c0bf227f35e5e67f387a0e08f11e81",
   "checkpoint_sha256": "43de830af0c903d00d3dc9a9d7ee03f34295b781a376fc5f9b2f7d03ab626533",
-  "restored_csv_sha256": "5e7640f1cf20a78472930eaba5250b754230ee400ede93d26ba6985bc44e4e91",
+  "restored_csv_sha256": "1d211d364c4c2b854cc7fedc2780e9c75f20124111c4c90b82c67711f55ba0f6",
   "source_commit": "24aebc071b8729933dc6188e91127e79060ae189",
   "recomputed_comparisons": 40,
   "holm_significant_decreases": 25,
   "holm_significant_increases": 0,
-  "archived_statistics_match": true
+  "archived_statistics_match": true,
+  "csv_output_newlines": "LF"
 }
