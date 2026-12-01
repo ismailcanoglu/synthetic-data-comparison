@@ -1,0 +1,42 @@
+{
+  "status": "DEVELOPMENT_SELECTION_REPRODUCTION",
+  "criterion": "mean_validation_ap_over_scenario_seed_records_per_model",
+  "weighting": "equal_scenario_seed_record_weight",
+  "tie_break": "lowest_epoch",
+  "development_seeds": [
+    9100,
+    9101,
+    9102,
+    9103,
+    9104,
+    9105,
+    9106,
+    9107,
+    9108,
+    9109
+  ],
+  "candidate_epochs": [
+    10,
+    50,
+    100
+  ],
+  "scenarios": [
+    "s1",
+    "s2a",
+    "s2b",
+    "s3a",
+    "s3b"
+  ],
+  "selected_epochs_by_model": {
+    "LR": 10,
+    "RF": 10
+  },
+  "input_sha256": {
+    "records": "faf782048badc42455c4b0d112abd8ee052b23cc9850b826d9a7b56f6b191f5d",
+    "selection_manifest": "78fcb916cfaea620a6d26d19d31a2f7b74741a16932da78f5e9ff9d40dc00b85",
+    "protocol": "dc76c823e91864c2ef1c1e203f6269fb4f1dcbc570f4433b7f956cc368184845"
+  },
+  "evaluation_results_read": false,
+  "training_run": false,
+  "warning": "s1/s3a/s3b reuse training distributions; n counts records, not independent datasets. This reproduces historical weighting and does not certify prospective freezing."
+}
